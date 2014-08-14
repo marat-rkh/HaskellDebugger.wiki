@@ -11,7 +11,7 @@ breakInfo_resty :: Type
 Instances
 Outputable BreakInfo
  
-```
+```haskell
 data ResumeSource
   Resume 
     resumeStmt :: String
