@@ -40,7 +40,8 @@ data History
         historyBreakInfo :: BreakInfo,
       
 ```
-Information from interpreter
+
+resumeApStack сontaints new_aps from code below.
 
 Intepreter.c
 ```c
