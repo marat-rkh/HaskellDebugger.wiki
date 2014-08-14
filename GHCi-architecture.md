@@ -1,4 +1,3 @@
-
 GHCi data structures
 
 ```haskell
@@ -32,7 +31,9 @@ data Resume
        resumeHistory   :: [History],
        resumeHistoryIx :: Int           -- 0 <==> at the top of the history
    }
+```
 
+```haskell
 data History
    = History {
         historyApStack   :: HValue,
