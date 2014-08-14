@@ -40,3 +40,23 @@ data History
         historyBreakInfo :: BreakInfo,
       
 ```
+Information from interpreter
+
+Intepreter.c
+```c
+size_words = BCO_BITMAP_SIZE(obj) + 2;
+new_aps = (StgAP_STACK *) allocate(cap, AP_STACK_sizeW(size_words));
+SET_HDR(new_aps,&stg_AP_STACK_info,CCS_SYSTEM); 
+new_aps->size = size_words;
+new_aps->fun = &stg_dummy_ret_closure; 
+
+// fill in the payload of the AP_STACK 
+new_aps->payload[0] = (StgClosure *)&stg_apply_interp_info;
+new_aps->payload[1] = (StgClosure *)obj;
+
+// copy the contents of the top stack frame into the AP_STACK
+for (i = 2; i < size_words; i++)
+{
+    new_aps->payload[i] = (StgClosure *)Sp[i-2];
+}
+```
