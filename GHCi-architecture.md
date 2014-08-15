@@ -70,7 +70,7 @@ for (i = 2; i < size_words; i++)
 
 Very good description of these things is given in GHC commentary for RTS in section [Storage/HeapObjects](https://ghc.haskell.org/trac/ghc/wiki/Commentary/Rts/Storage/HeapObjects).
 
-Structures under consideration are actually defined in file ghc/includes/rts/storage/Closures.h, comments there may be useful.
+Structures under consideration are actually defined in the file ghc/includes/rts/storage/Closures.h, comments there may be useful.
 
 Some useful information about what Entry Code, Info Table and Closures are is given in [description of STG machine](https://ghc.haskell.org/trac/ghc/wiki/Commentary/Compiler/GeneratedCode) in the section "Important concepts in the machine".
 
