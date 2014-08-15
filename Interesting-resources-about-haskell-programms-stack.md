@@ -1,9 +1,11 @@
-1) https://ghc.haskell.org/trac/ghc/wiki/NewGhciDebugger
+1) Main page devoted to the problem of explicit stack on GHC Commentary website:
 
-2) Comparison of some solutions
+* https://ghc.haskell.org/trac/ghc/wiki/ExplicitCallStack
+
+2) Comparison of some solutions:
 
 * https://ghc.haskell.org/trac/ghc/wiki/ExplicitCallStack/StackTraceExperience
 
-3) Homepage of one of the solutions tested in 
+3) Homepage of one of the solutions tested above:
 
 * http://projects.haskell.org/hat/
