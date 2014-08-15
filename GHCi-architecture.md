@@ -68,7 +68,7 @@ for (i = 2; i < size_words; i++)
 
 ### Description for StgClosure, StgThunkHeader and StgAP_STACK
 
-Very good description of these thing is given in GHC commentary for RTS in section [Storage/HeapObjects](https://ghc.haskell.org/trac/ghc/wiki/Commentary/Rts/Storage/HeapObjects).
+Very good description of these things is given in GHC commentary for RTS in section [Storage/HeapObjects](https://ghc.haskell.org/trac/ghc/wiki/Commentary/Rts/Storage/HeapObjects).
 
 Structures under consideration are actually defined in file ghc/includes/rts/storage/Closures.h, comments there may be useful.
 
