@@ -1,4 +1,8 @@
-GHCi data structures
+### General info
+
+[Description](https://ghc.haskell.org/trac/ghc/wiki/NewGhciDebugger) of how breakpoints mechanism is implemented in GHCi. Useful when working with GHCi source code.
+
+### GHCi data structures
 
 ```haskell
 data BreakInfo 
