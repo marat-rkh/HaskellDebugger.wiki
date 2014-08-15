@@ -66,7 +66,7 @@ for (i = 2; i < size_words; i++)
 
 Very good description of these thing is given in GHC commentary for RTS in section [Storage/HeapObjects](https://ghc.haskell.org/trac/ghc/wiki/Commentary/Rts/Storage/HeapObjects).
 
-All are actually defined in file ghc/includes/rts/storage/Closures.h, comments there may be useful.
+Structures under consideration are actually defined in file ghc/includes/rts/storage/Closures.h, comments there may be useful.
 
 Some useful information about what Entry Code, Info Table and Closure are is [here](https://ghc.haskell.org/trac/ghc/wiki/Commentary/Compiler/GeneratedCode) in the section "Important concepts in the machine".
 
@@ -84,7 +84,9 @@ typedef struct StgClosure_ {
 } *StgClosurePtr; // StgClosure defined in rts/Types.h
 ```
 This structure represents heap object. Heap objects are closures, if I've got the idea right. All heap objects have header and payload.
+
 Main part of the header is pointer to InfoTable. InfoTable contains different information, for example, closure type and layout of payload (payload's structure, how objects located there). This info is used by Garbage Collector (GC) in particular. Another important thing stored in InfoTable is entry code. It is used to evaluate the closure.
+
 Payload contains different information about closure depending on it's type. For example, payload of Function Closures stores free variables of the function.
 
 2) StgThunkHeader
