@@ -9,3 +9,9 @@
 3) Homepage of one of the solutions tested above:
 
 * http://projects.haskell.org/hat/
+
+4) Tool for Haskell stack tracing
+
+* http://www.cs.york.ac.uk/fp/hat/
+
+I'm not sure If it does exactly what is needed and if it can be freely used, but looks towardly
